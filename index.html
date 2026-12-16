@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="下载 ZeroTar 客户端，在 Windows、macOS 或 Linux 上将容器镜像保存为 tar 文件，无需安装 Docker。">
+  <title>ZeroTar · 容器镜像下载工具</title>
+  <link rel="icon" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols">
+    <symbol id="windows" viewBox="0 0 24 24">
+      <path d="M2 2h9.35v9.35H2zm10.65 0H22v9.35h-9.35zM2 12.65h9.35V22H2zm10.65 0H22V22h-9.35z"/>
+    </symbol>
+    <symbol id="darwin" viewBox="0 0 24 24">
+      <path d="M16.9 1c.13 1.35-.47 2.74-1.26 3.66-.82.96-2.13 1.68-3.39 1.56-.15-1.19.46-2.63 1.24-3.5C14.35 1.73 15.8 1.08 16.9 1ZM20.7 8.58c-3.62 2.23-3.35 7.02.56 8.59-.41 1.25-1.05 2.41-1.89 3.59-1.04 1.48-1.94 2.32-3.31 2.32-1.39 0-2.05-.85-3.95-.85-1.86 0-2.71.87-3.9.87-1.35 0-2.43-1.25-3.37-2.6C2 16.47 1.12 10.6 4.38 7.85c1.14-.98 2.46-1.4 3.87-1.4 1.48 0 2.86.97 3.78.97.86 0 2.79-1.16 4.48-1.07 1.65.08 3.16.71 4.19 2.23Z"/>
+    </symbol>
+    <symbol id="linux" viewBox="0 0 28 28">
+      <path d="M13.6 1.2C8.6 1.2 9 6.4 8.8 8.6 8.6 11.4 4 14.1 4 19c0 4.1 4.1 6.4 9.7 6.4 6.3 0 10.4-2.7 10.4-6.7 0-3.8-4.5-7.7-4.7-10.4-.2-3.4-.7-7.1-5.8-7.1Z"/>
+      <g fill="white">
+        <ellipse cx="11.4" cy="7.7" rx="1.5" ry="2.1"/><ellipse cx="15.7" cy="7.7" rx="1.7" ry="2.1"/>
+        <path d="M10.5 10.6c-.5 2.5-3.6 5.1-3.2 9 .7 5.8 12.3 5.9 13-.1.4-3.7-2.5-6.9-3.5-9.1Z"/>
+      </g>
+      <ellipse cx="11.9" cy="8.2" rx=".72" ry="1.2"/><ellipse cx="15.4" cy="8.2" rx=".8" ry="1.2"/>
+      <g fill="#ffbd30" stroke="currentColor" stroke-width=".8" stroke-linejoin="round">
+        <path d="M10.3 10.1q3.1-3 6.9 0-3.3 4-6.9 0Z"/>
+        <path d="M2.2 24.5 3 20l2.2-.5 1.6-2 4.4 7c-.4 3.5-6 .3-9 0Zm14.9-.1 2.1-6.6q3.4 3.3 4.4 1l2.5 4.1c-3.7 1.4-7.7 6.1-9 1.5Z"/>
+      </g>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24">
+      <path d="m12 2 8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5zM8.5 11.5l2.5 2.6 4.8-5"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap between">
+      <div class="brand"><img src="./assets/mark.svg" alt="" width="35" height="35">ZeroTar</div>
+      <nav aria-label="主导航"><a href="#download">下载</a><a href="#help">使用帮助</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <h1>无需安装 Docker，<wbr>也能<span>下载镜像</span></h1>
+        <p>用 ZeroTar 把容器镜像保存为 tar 文件，带到离线服务器上导入。<br>支持镜像搜索、多源下载和断点续传。</p>
+      </div>
+      <img src="./assets/layers.svg" width="300" height="200" alt="">
+    </div>
+
+    <section id="download" aria-labelledby="download-title">
+      <div class="between heading">
+        <h2 id="download-title">下载客户端</h2>
+        <p class="release"><strong>v2.1.6</strong> <time datetime="2026-12-15">2026-12-15</time></p>
+      </div>
+
+      <div class="system">
+        <h3><svg aria-hidden="true"><use href="#windows"/></svg>Windows</h3>
+
+
+        <a class="file" href="./downloads/v2.1.6/windows_amd64/zerotar-client.exe" download aria-label="下载 Windows x64 客户端，10.9 MiB">
+          <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+          x64<small>10.9 MiB</small>
+        </a>
+
+        <a class="file" href="./downloads/v2.1.6/windows_arm64/zerotar-client.exe" download aria-label="下载 Windows ARM64 客户端，9.9 MiB">
+          <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+          ARM64<small>9.9 MiB</small>
+        </a>
+
+      </div>
+
+      <div class="system">
+        <h3><svg aria-hidden="true"><use href="#darwin"/></svg>macOS</h3>
+
+
+        <a class="file" href="./downloads/v2.1.6/darwin_arm64/zerotar-client" download aria-label="下载 macOS Apple Silicon 客户端，10.0 MiB">
+          <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+          Apple Silicon<small>10.0 MiB</small>
+        </a>
+
+        <a class="file" href="./downloads/v2.1.6/darwin_amd64/zerotar-client" download aria-label="下载 macOS Intel 客户端，10.7 MiB">
+          <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+          Intel<small>10.7 MiB</small>
+        </a>
+
+      </div>
+
+      <div class="system">
+        <h3><svg aria-hidden="true"><use href="#linux"/></svg>Linux</h3>
+
+
+        <a class="file" href="./downloads/v2.1.6/linux_amd64/zerotar-client" download aria-label="下载 Linux x64 客户端，10.5 MiB">
+          <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+          x64<small>10.5 MiB</small>
+        </a>
+
+        <a class="file" href="./downloads/v2.1.6/linux_arm64/zerotar-client" download aria-label="下载 Linux ARM64 客户端，9.8 MiB">
+          <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+          ARM64<small>9.8 MiB</small>
+        </a>
+
+      </div>
+
+      <div class="between note">
+        <p>请按运行 ZeroTar 的电脑选择版本。</p>
+        <a href="./downloads/v2.1.6/SHA256SUMS"><svg class="icon" aria-hidden="true"><use href="#check"/></svg>SHA-256 校验值</a>
+      </div>
+    </section>
+
+    <section id="help" aria-labelledby="help-title">
+      <h2 id="help-title">使用帮助</h2>
+      <div class="guide">
+        <ol>
+          <li>
+            <h3>启动客户端</h3>
+            <p>Windows 双击 <code>zerotar-client.exe</code>。macOS 和 Linux 在下载目录运行以下命令。</p>
+            <pre><code>chmod +x ./zerotar-client
+./zerotar-client</code></pre>
+            <p>浏览器会自动打开本地界面。下载期间请保持客户端运行。</p>
+          </li>
+          <li>
+            <h3>下载镜像</h3>
+            <p>输入 <code>ubuntu:24.04</code>，选择目标机器的平台，确认保存目录后点击「添加下载」。</p>
+            <p>默认平台是 <code>linux/amd64</code>。如果目标服务器使用 ARM64，即使在 Windows x64 上下载，也要选 <code>linux/arm64</code>。</p>
+          </li>
+          <li>
+            <h3>在目标机器上导入</h3>
+            <p>把 tar 文件复制到装有 Docker 的目标机器，在文件所在目录运行以下命令。请按实际镜像和平台替换文件名。</p>
+            <pre><code>docker load -i ubuntu_24.04_linux_amd64.tar</code></pre>
+          </li>
+        </ol>
+        <a class="preview" href="./assets/client.webp" aria-label="查看客户端界面大图">
+          <img src="./assets/client.webp" alt="ZeroTar 正在下载 linux/amd64 平台的 ubuntu:24.04 镜像" width="930" height="650" loading="lazy">
+        </a>
+      </div>
+      <details>
+        <summary>如何使用命令行下载？</summary>
+        <p>运行 <code>./zerotar-client --version</code> 查看版本，Windows PowerShell 使用 <code>.\zerotar-client.exe -V</code>。本页提供的版本是 <code>v2.1.6</code>。</p>
+        <p>在客户端所在目录运行对应的命令。下载 ARM64 镜像时，在命令末尾加上 <code>-p linux/arm64</code>。</p>
+        <p>macOS 和 Linux</p>
+        <pre><code>./zerotar-client pull ubuntu:24.04</code></pre>
+        <p>Windows PowerShell</p>
+        <pre><code>.\zerotar-client.exe pull ubuntu:24.04</code></pre>
+      </details>
+      <details>
+        <summary>如何继续未完成的下载？</summary>
+        <p>关闭浏览器标签页后，下载仍会继续。如果已经退出客户端，重新启动后点击「继续」。</p>
+        <p>使用命令行时，按 <kbd>Ctrl+C</kbd> 保存进度，再在原目录执行相同命令即可续传。</p>
+      </details>
+      <details>
+        <summary>下载私有镜像时，凭据会发给谁？</summary>
+        <p>客户端默认使用两个共享 Gateway，无需额外配置。下载私有镜像时，两个 Gateway 也会收到你提供的仓库用户名和密码或令牌。</p>
+        <p>如果只想把凭据发给镜像仓库，请在命令行的 <code>pull</code> 命令末尾加上 <code>-url=</code>，禁用 Gateway。</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
