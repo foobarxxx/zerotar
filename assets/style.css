@@ -19,7 +19,7 @@ a:hover, summary:hover { text-decoration: underline; text-underline-offset: .25e
 .symbols { position: absolute; }
 .icon { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
 header { border-bottom: 1px solid var(--line); }
-header .wrap { min-height: 74px; }
+header .wrap { min-height: 74px; flex-wrap: wrap; }
 .brand { gap: 9px; font-size: 23px; font-weight: 740; letter-spacing: -.035em; }
 nav { gap: 36px; font-size: 15px; font-weight: 550; }
 nav a { color: var(--ink); padding-block: 12px; }
@@ -27,14 +27,14 @@ nav a:hover { color: var(--blue); }
 .intro { padding-block: 32px 36px; }
 .intro img { width: 29%; height: auto; }
 h1 { font-size: clamp(32px, 4.1vw, 44px); line-height: 1.35; letter-spacing: -.035em; text-wrap: balance; }
-h1 span { color: var(--blue); }
+h1 span span { color: var(--blue); }
 p, small { color: var(--muted); }
 .intro p { margin-top: 16px; font-size: 17px; line-height: 1.85; }
 section { scroll-margin-top: 24px; }
 h2 { font-size: 24px; line-height: 1.4; }
 h3 { font-size: 17px; font-weight: 640; }
 .heading { padding-bottom: 18px; }
-.release { font-variant-numeric: tabular-nums; gap: 12px; font-size: 14px; }
+.release { flex-wrap: wrap; font-variant-numeric: tabular-nums; gap: 12px; font-size: 14px; }
 .release strong { color: var(--blue); font-weight: 600; }
 .release time { border-left: 1px solid #ccd6e3; padding-left: 12px; line-height: 1; }
 .system {
@@ -83,7 +83,7 @@ details[open] summary::after { transform: translateY(5px) rotate(225deg); }
   header .wrap { min-height: 62px; }
   .brand { gap: 6px; font-size: 20px; }
   .brand img { width: 30px; height: 30px; }
-  nav { gap: 20px; font-size: 14px; }
+  nav { gap: 12px; font-size: 14px; }
   .intro { padding: 40px 0; }
   .intro img { display: none; }
   h1 { font-size: clamp(30px, 7vw, 34px); }
@@ -102,4 +102,20 @@ details[open] summary::after { transform: translateY(5px) rotate(225deg); }
   .guide { grid-template-columns: 100%; margin: 20px 0 28px; }
   li { padding-left: 32px; }
   pre { font-size: 14px; padding-inline: 10px; }
+}
+
+#languages { white-space: nowrap; color: var(--muted); }
+#languages button {
+  padding: 10px 3px;
+  background: none;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+#languages button[aria-pressed="true"] { color: var(--blue); font-weight: 700; }
+#languages button:hover { text-decoration: underline; text-underline-offset: .25em; }
+@media (max-width: 359px) {
+  header .wrap { padding-top: 10px; }
+  nav { width: 100%; justify-content: space-between; }
 }
